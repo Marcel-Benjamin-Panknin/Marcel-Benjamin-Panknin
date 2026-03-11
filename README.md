@@ -17,11 +17,16 @@ Welcome to my GitHub profile. I am a passionate Full-Stack Developer with a focu
 - **Frontend:** Next.js, React, TailwindCSS, TypeScript
 - **Backend:** Supabase, Node.js, Drizzle ORM, PostgreSQL
 - **AI & Data:** Vercel AI SDK, RAG Systems, LLM Integration (OpenAI, Anthropic, Google, Azure), Upstash Redis
+- **Desktop & Systems:** Tauri, Rust, Go
 - **Tools:** TanStack Query, Zod, Vitest, Playwright, Turborepo
 
 ---
 
 ## 📚 Selected Projects
+
+### 🎙️ [Voicely](https://voicely.de/)
+*Developed at Relationflow*
+A native macOS & Windows voice-to-text app built with Tauri, React and Rust. Features real-time dictation via Deepgram and a fully local privacy mode powered by whisper.cpp — with native CoreAudio capture for seamless Bluetooth/AirPods support.
 
 ### 🤖 [Corporate-LLM](https://www.corporatellm.de/)
 *Developed at Relationflow*
