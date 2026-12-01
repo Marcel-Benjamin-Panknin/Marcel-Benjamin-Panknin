@@ -1,6 +1,6 @@
 # Hi, I'm Marcel 👋
 
-**CEO & CTO at [RelationFlow](https://relationflow.io) · Senior AI Developer at Everlast AI**
+**CEO & CTO at [RelationFlow](https://relationflow.io) · Senior AI Developer at [Everlast Consulting GmbH](https://github.com/Everlast-Consulting-GmbH)**
 
 I build AI software that lets teams hand off real work: agents, skills and workflows instead of just a chat window. Self-taught since 2019, from PHP and jQuery to TypeScript, Rust and a lot of agents working in parallel.
 
